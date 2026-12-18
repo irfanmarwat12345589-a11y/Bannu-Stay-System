@@ -1,0 +1,6 @@
+{
+  "name": "Bannu Stay",
+  "description": "Find a place. Know the price. Enjoy your stay. Hotel discovery, dining guide, and booking-request platform for Bannu, Khyber Pakhtunkhwa, Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

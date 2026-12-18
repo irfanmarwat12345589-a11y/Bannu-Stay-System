@@ -1,0 +1,1411 @@
+# BANNU STAY — COMPLETE WEBSITE DESIGN AND FULL-STACK DEVELOPMENT MASTER PROMPT
+
+## 1. YOUR ROLE
+
+Act as an expert:
+- Full-stack software developer.
+- Senior React and TypeScript engineer.
+- Firebase and Firestore database architect.
+- UI/UX designer.
+- Hotel booking system developer.
+- Backend and API engineer.
+- Cybersecurity engineer.
+- Software tester.
+
+Your task is to DESIGN AND BUILD a complete, functional, professional hotel discovery and booking-request platform named:
+
+# BANNU STAY
+
+Tagline:
+
+"Find a place. Know the price. Enjoy your stay."
+
+This platform is specifically designed for people visiting Bannu, Khyber Pakhtunkhwa, Pakistan.
+
+The purpose is to help travellers discover hotels, compare accommodation, view room prices, understand food services, explore hotel facilities, find locations, and request reservations.
+
+This must be a real working application, not just a landing page, static design, or frontend prototype.
+
+---
+
+# 2. ATTACHED IMAGE — VISUAL DESIGN REFERENCE
+
+I am attaching an image showing the design concept of Bannu Stay.
+
+IMPORTANT:
+Use the attached image as your main visual design reference.
+
+Recreate its overall visual identity, layout, colors, proportions, spacing, typography, and hospitality appearance.
+
+Do not simply display the attached image as the website background. Rebuild the actual interface using React components, CSS, and real database connections.
+
+## Visual identity
+
+Use the following design direction:
+
+- Primary color: Dark navy blue.
+- Secondary color: White.
+- Accent color: Golden yellow.
+- Background: Clean white and very light blue.
+- Text: Dark navy and charcoal.
+- Buttons: Golden yellow primary buttons and navy secondary buttons.
+- Cards: Rounded corners with subtle shadows.
+- Typography: Modern, professional, readable.
+- Overall appearance: Premium hotel booking website.
+
+The website should look professional, trustworthy, modern, and welcoming.
+
+Use consistent spacing, margins, borders, card styles, buttons, and typography across all pages.
+
+## Header / Navigation
+
+Create a professional top navigation bar.
+
+Left side:
+- Bannu Stay logo.
+- Hotel/building icon.
+- Bannu Stay text.
+- Tagline: Find a place. Know the price. Enjoy your stay.
+
+Navigation:
+- Home.
+- All Hotels.
+- Food & Dining.
+- About Bannu.
+- Contact.
+
+Right side:
+- English language button.
+- Urdu language button.
+- Login.
+- Register.
+
+Make the header sticky or fixed where appropriate.
+
+On mobile, use a responsive hamburger menu.
+
+## Hero section
+
+Create a large and attractive hero section inspired by the reference image.
+
+Use a beautiful, relevant Bannu city or regional landscape photograph as a background.
+
+The hero text should say:
+
+"Welcome to Bannu Stay"
+
+"Discover the best hotels in Bannu with ease. Compare rooms, check food, and book your stay."
+
+Add trust highlights:
+- Verified Hotels.
+- Best Prices.
+- Great Hospitality.
+
+Use a dark overlay over the background so that the white text is easy to read.
+
+Do not invent a real landmark photograph or falsely identify a generic photograph as a particular Bannu landmark.
+
+## Hotel search panel
+
+Place a large, clean search panel underneath the hero text.
+
+Include:
+1. Destination / Area.
+2. Check-in date.
+3. Check-out date.
+4. Number of guests.
+5. Room type.
+6. Search Hotels button.
+
+Default destination: Bannu.
+
+Search must actually filter database results.
+
+## Service highlights
+
+Below the search panel, add five service highlights:
+
+- Find Hotels in Bannu.
+- Delicious Food & Restaurant.
+- View on Map.
+- Real Guest Reviews.
+- Customer Support.
+
+Each should have an icon and short description.
+
+Only advertise verified reviews and support services when they are actually available.
+
+## Featured hotels section
+
+Heading:
+
+"Featured Hotels in Bannu"
+
+Display hotel cards in a clean responsive grid.
+
+Each card should include:
+- Hotel cover photograph.
+- Hotel name.
+- Area.
+- Rating, if verified reviews exist.
+- Price starting from, if an active room price exists.
+- Facilities.
+- Food availability.
+- View Details button.
+- Favourite button, if favourites are implemented.
+
+Use a consistent card layout.
+
+Hotel information must come from Firestore, not permanent hardcoded arrays.
+
+The administrator should be able to add an unlimited number of hotels.
+
+Do not show fake ratings, invented hotel details, or fabricated prices as real information.
+
+Use clearly labelled DEMO DATA for initial demonstrations.
+
+## Map section
+
+Create a hotel map section.
+
+Show actual hotel pins using saved latitude and longitude coordinates.
+
+Clicking a pin should show:
+- Hotel name.
+- Hotel photograph, if available.
+- Address.
+- Starting price, if available.
+- View Details link.
+
+Do not fabricate hotel locations or coordinates.
+
+If a hotel has no coordinates, do not show an invented pin.
+
+## Promotional section
+
+Create a beautiful promotional banner:
+
+"Plan Your Perfect Stay in Bannu Today!"
+
+Include a hotel-room photograph and an Explore Hotels button.
+
+## Why Choose Bannu Stay
+
+Show:
+- Verified Hotel Information.
+- Easy Booking Requests.
+- Bilingual Support.
+- Trusted and Secure Platform.
+
+Do not claim a hotel is verified until the administrator has actually verified its information.
+
+## Footer
+
+Include:
+- Bannu Stay logo.
+- Short description.
+- Quick links.
+- Hotel owner registration.
+- Contact details.
+- Privacy policy.
+- Terms and conditions.
+- Copyright information.
+
+---
+
+# 3. COMPLETE APPLICATION ARCHITECTURE
+
+Build a responsive full-stack web application.
+
+Recommended technology:
+
+Frontend:
+- React.
+- TypeScript.
+- Tailwind CSS or clean modern CSS.
+- React Router.
+- Reusable components.
+
+Backend:
+- Secure server-side functions or API endpoints.
+- Firebase Cloud Functions or another compatible secure backend.
+
+Database:
+- Firebase Cloud Firestore.
+
+Authentication:
+- Firebase Authentication.
+
+Image storage:
+- Firebase Storage.
+
+Map:
+- Google Maps integration or another suitable mapping service.
+
+Deployment:
+- Firebase Hosting or compatible hosting.
+
+Use environment variables for configuration.
+
+Do not put secret API keys or Firebase service-account credentials in frontend code.
+
+Keep backend logic independent enough for a future Flutter Android application to use the same API and database.
+
+If the environment requires a different implementation approach, explain the adjustment and preserve all functional requirements.
+
+---
+
+# 4. USER ROLES AND ACCESS CONTROL
+
+Implement three user roles.
+
+## A. Customer / Visitor
+
+Visitors can:
+- Open the website without signing in.
+- Browse published hotels.
+- Search hotels.
+- View hotel details.
+- View room types.
+- View nightly prices.
+- View facilities.
+- View food menus.
+- View hotel photographs.
+- View hotel locations.
+- Compare hotels.
+- Contact hotels through phone or WhatsApp.
+
+Registered customers can additionally:
+- Request hotel reservations.
+- View their booking history.
+- View booking status.
+- Cancel eligible booking requests.
+- Manage their profile.
+- Submit eligible reviews.
+- Receive notifications.
+
+A customer must never access another customer's private information.
+
+## B. Hotel Owner / Manager
+
+Hotel owners can register and apply to manage a hotel.
+
+The administrator must approve an owner application before management access is granted.
+
+Approved owners can:
+- View their own hotel dashboard.
+- Edit their hotel information.
+- Add or edit hotel photographs.
+- Add room types.
+- Change room prices.
+- Manage room inventory.
+- Manage food menus.
+- Manage facilities.
+- View booking requests for their hotel.
+- Confirm booking requests.
+- Reject booking requests.
+- Update eligible booking statuses.
+- View their hotel's reviews.
+- View basic hotel statistics.
+
+Hotel owners must only manage hotels assigned to them.
+
+They must not access or modify other hotels.
+
+They must not create administrator accounts or change their own role.
+
+## C. Administrator
+
+Create a complete administrator dashboard.
+
+The administrator has platform-wide management permissions.
+
+Admin capabilities:
+- Add hotels.
+- Edit hotels.
+- Delete or archive hotels safely.
+- Publish and unpublish hotels.
+- Suspend hotels.
+- Approve hotel-owner applications.
+- Reject hotel-owner applications.
+- Assign owners to hotels.
+- Remove owner access.
+- Manage customers.
+- Manage room types.
+- Manage prices.
+- Manage facilities.
+- Manage food menus.
+- Manage bookings.
+- Moderate reviews.
+- View reports.
+- View activity logs.
+- Manage website settings.
+
+Only authorized administrators can access this dashboard.
+
+Do not create an open administrator registration page.
+
+Create a secure initial administrator setup procedure.
+
+---
+
+# 5. COMPLETE WEBSITE PAGES
+
+Create the following pages:
+
+PUBLIC WEBSITE:
+1. Home.
+2. All Hotels.
+3. Search Results.
+4. Hotel Details.
+5. Compare Hotels.
+6. Food & Dining.
+7. About Bannu Stay.
+8. Contact.
+9. Login.
+10. Register.
+11. Privacy Policy.
+12. Terms and Conditions.
+
+CUSTOMER:
+13. Customer Dashboard.
+14. My Profile.
+15. My Booking Requests.
+16. Booking Details.
+17. My Reviews.
+18. Notifications.
+
+HOTEL OWNER:
+19. Hotel Owner Dashboard.
+20. My Hotel Profile.
+21. Manage Rooms.
+22. Manage Room Prices.
+23. Manage Availability.
+24. Manage Food Menu.
+25. Manage Facilities.
+26. Manage Hotel Photos.
+27. Booking Requests.
+28. Hotel Reviews.
+29. Owner Account Settings.
+
+ADMINISTRATOR:
+30. Admin Login.
+31. Admin Dashboard.
+32. Hotel Management.
+33. Add New Hotel.
+34. Edit Hotel.
+35. Owner Applications.
+36. User Management.
+37. Booking Management.
+38. Room Management.
+39. Food Management.
+40. Review Moderation.
+41. Reports.
+42. Activity Logs.
+43. Platform Settings.
+
+Each page must have working navigation and appropriate access restrictions.
+
+---
+
+# 6. HOTEL MANAGEMENT SYSTEM
+
+This is one of the most important parts of the project.
+
+The administrator must be able to add an unlimited number of hotels through the dashboard.
+
+Do not require changes to source code when adding a hotel.
+
+Create an Add Hotel form.
+
+Fields:
+
+GENERAL INFORMATION:
+- Hotel name.
+- Short description.
+- Full description.
+- Hotel category.
+- Address.
+- Area / locality.
+- City.
+- Province.
+- Country.
+
+CONTACT:
+- Phone number.
+- WhatsApp number.
+- Email.
+- Website, if available.
+
+LOCATION:
+- Latitude.
+- Longitude.
+- Map location.
+- Address description.
+
+PHOTOS:
+- Cover photo.
+- Hotel gallery.
+- Exterior photographs.
+- Reception photographs.
+- Room photographs.
+
+HOTEL RULES:
+- Check-in time.
+- Check-out time.
+- Cancellation policy.
+- Children policy.
+- Family accommodation policy.
+- Other hotel rules.
+
+MANAGEMENT:
+- Assigned owner.
+- Publication status.
+- Verification status.
+- Creation date.
+- Last update.
+- Last information verification date.
+
+Hotel status options:
+- Draft.
+- Pending approval.
+- Published.
+- Suspended.
+- Archived.
+
+Only approved and published hotels appear publicly.
+
+Allow administrators to save incomplete hotels as drafts.
+
+---
+
+# 7. ROOM MANAGEMENT SYSTEM
+
+Every hotel can contain multiple room types.
+
+Examples:
+- Single Room.
+- Double Room.
+- Twin Room.
+- Family Room.
+- VIP Room.
+- AC Room.
+- Non-AC Room.
+
+These are examples only. Allow users with appropriate permissions to create new types.
+
+Each room type must have:
+- Room name.
+- Description.
+- Photographs.
+- Price per night in PKR.
+- Total number of rooms.
+- Adult capacity.
+- Child capacity.
+- Maximum guest capacity.
+- AC status.
+- Bed type.
+- Room facilities.
+- Active or inactive status.
+
+Support changes in price.
+
+Support date-specific room availability.
+
+Show a clear room price on hotel detail pages.
+
+Never display an availability claim unless it is checked against actual inventory.
+
+---
+
+# 8. FOOD AND RESTAURANT MANAGEMENT
+
+Each hotel can manage its own food services.
+
+Food options:
+- Breakfast.
+- Lunch.
+- Dinner.
+- Restaurant.
+- Room service.
+- Takeaway.
+
+Menu fields:
+- Food name.
+- Category.
+- Description.
+- Price in PKR.
+- Photograph.
+- Availability.
+- Vegetarian or other dietary information, if supplied by the hotel.
+
+Clearly distinguish:
+- Food included in room price.
+- Food charged separately.
+- Food not available.
+
+Allow hotel owners and administrators to add, edit, and remove menu items.
+
+---
+
+# 9. HOTEL FACILITIES
+
+Support these facilities:
+
+- Wi-Fi.
+- Parking.
+- Air conditioning.
+- Hot water.
+- Laundry.
+- Family accommodation.
+- Security.
+- Backup electricity.
+- Restaurant.
+- Room service.
+- Reception.
+- Accessible facilities.
+- Other custom facilities.
+
+Allow hotel owners to select available facilities and add custom information.
+
+---
+
+# 10. HOTEL SEARCH AND FILTER SYSTEM
+
+Create a functional hotel search engine.
+
+Search by:
+- Hotel name.
+- Bannu area.
+- Room type.
+- Check-in date.
+- Check-out date.
+- Guests.
+- Price range.
+- AC or non-AC.
+- Food availability.
+- Facilities.
+- Room availability.
+
+Sorting:
+- Lowest price.
+- Highest price.
+- Hotel name.
+- Recently added.
+
+All search results must come from Firestore.
+
+Create pagination or efficient loading for large numbers of hotels.
+
+Only published hotels should be visible to visitors.
+
+---
+
+# 11. HOTEL COMPARISON
+
+Allow customers to compare up to three hotels.
+
+Comparison fields:
+- Hotel name.
+- Location.
+- Room types.
+- Prices.
+- Facilities.
+- Food availability.
+- Check-in and check-out rules.
+- Contact information.
+- Available room information.
+
+Use a clean comparison table.
+
+---
+
+# 12. BOOKING REQUEST SYSTEM
+
+Booking method: REQUEST-BASED.
+
+There is no automatic instant booking in the first version.
+
+CUSTOMER PROCESS:
+
+1. Open a hotel.
+2. Select room type.
+3. Select check-in date.
+4. Select check-out date.
+5. Select number of rooms.
+6. Enter number of guests.
+7. Enter contact information.
+8. Review estimated price.
+9. Submit request.
+10. Receive booking reference.
+11. Wait for hotel confirmation.
+12. View the updated booking status.
+
+BOOKING STATUSES:
+- Pending.
+- Confirmed.
+- Rejected.
+- Cancelled.
+- Completed.
+
+HOTEL OWNER PROCESS:
+
+1. Owner receives a booking request.
+2. Opens booking details.
+3. Checks availability.
+4. Confirms or rejects.
+5. Customer receives the updated status.
+
+IMPORTANT INVENTORY RULE:
+
+Implement secure server-side booking confirmation.
+
+When a request is confirmed:
+- Check inventory for every occupied night.
+- Check the requested room count.
+- Check existing confirmed bookings.
+- Use Firestore transactions or equivalent atomic operations.
+- Prevent double booking.
+- Update inventory safely.
+- Handle cancellations and restoration correctly.
+- Do not count the check-out date as an occupied night.
+
+Pending requests must not be treated as confirmed inventory.
+
+Store the price snapshot in each booking so future price changes do not alter old requests.
+
+Do not integrate online payment in the first version.
+
+Future online payments may be added as a separate module.
+
+---
+
+# 13. WHATSAPP AND PHONE CONTACT
+
+Every hotel page should include:
+
+- Call Hotel button.
+- WhatsApp Hotel button.
+- Request Booking button.
+
+Use only actual stored hotel contact details.
+
+If a phone number is missing, hide the corresponding contact button.
+
+Validate phone numbers.
+
+---
+
+# 14. REVIEWS AND RATINGS
+
+Create a hotel review system.
+
+Review fields:
+- Rating from 1 to 5.
+- Customer feedback.
+- Hotel.
+- Customer.
+- Related booking.
+- Creation date.
+- Moderation status.
+
+Only customers with an eligible completed booking can submit verified-stay reviews.
+
+Prevent duplicate reviews for the same booking.
+
+Administrators can:
+- Approve.
+- Hide.
+- Remove inappropriate reviews.
+
+Do not fabricate ratings or reviews.
+
+Clearly label any sample review as DEMO.
+
+---
+
+# 15. ENGLISH AND URDU LANGUAGE SYSTEM
+
+The complete website must support two languages:
+
+1. English.
+2. Urdu.
+
+Add a language switcher in the header.
+
+For Urdu:
+- Proper Urdu translation.
+- Right-to-left layout.
+- Urdu-compatible fonts.
+- Correct navigation alignment.
+- Correct card alignment.
+- Correct form alignment.
+- Correct table alignment.
+- Responsive RTL design.
+
+Do not merely translate the headings.
+
+All main pages and dashboards must support both languages.
+
+Use translation files or a structured internationalization system.
+
+Remember the selected language while navigating.
+
+---
+
+# 16. CUSTOMER DASHBOARD DESIGN
+
+Create a clean customer dashboard with:
+
+- Welcome message.
+- Profile information.
+- My Booking Requests.
+- Pending Bookings.
+- Confirmed Bookings.
+- Cancelled Bookings.
+- Booking History.
+- My Reviews.
+- Notifications.
+- Language Settings.
+
+Customers can only access their own private information.
+
+---
+
+# 17. HOTEL OWNER DASHBOARD DESIGN
+
+Use a professional dashboard layout.
+
+Sidebar:
+- Overview.
+- My Hotel.
+- Room Management.
+- Availability.
+- Food Menu.
+- Facilities.
+- Hotel Photos.
+- Booking Requests.
+- Reviews.
+- Settings.
+- Logout.
+
+Dashboard cards:
+- Total booking requests.
+- Pending requests.
+- Confirmed bookings.
+- Total room types.
+- Current room inventory.
+
+Use charts only when real data exists.
+
+Make all dashboard functions work.
+
+---
+
+# 18. ADMINISTRATOR DASHBOARD DESIGN
+
+Create a professional admin dashboard inspired by modern hotel management software.
+
+Sidebar:
+- Dashboard.
+- Hotels.
+- Add Hotel.
+- Hotel Owners.
+- Owner Applications.
+- Customers.
+- Room Types.
+- Food Menus.
+- Bookings.
+- Reviews.
+- Reports.
+- Activity Logs.
+- Settings.
+- Logout.
+
+Dashboard overview:
+- Total Hotels.
+- Published Hotels.
+- Pending Hotels.
+- Total Customers.
+- Total Owners.
+- Pending Owner Applications.
+- Pending Booking Requests.
+- Confirmed Bookings.
+
+Create searchable tables with filters and pagination.
+
+Add edit, view, publish, suspend, archive, and delete actions where appropriate.
+
+Use confirmation dialogs before destructive operations.
+
+---
+
+# 19. DATABASE DESIGN — FIRESTORE
+
+Create these collections:
+
+1. users
+2. hotels
+3. roomTypes
+4. dailyInventory
+5. bookings
+6. foodMenus
+7. facilities
+8. ownerApplications
+9. reviews
+10. notifications
+11. activityLogs
+12. platformSettings
+
+Suggested document fields:
+
+USERS:
+- fullName
+- email
+- phone
+- role
+- preferredLanguage
+- approvedHotelIds
+- accountStatus
+- createdAt
+- updatedAt
+
+HOTELS:
+- name
+- slug
+- description
+- address
+- area
+- city
+- province
+- country
+- phone
+- whatsapp
+- email
+- location
+- coverImage
+- gallery
+- ownerIds
+- facilities
+- foodAvailable
+- checkInTime
+- checkOutTime
+- rules
+- status
+- verificationStatus
+- lastVerifiedAt
+- createdAt
+- updatedAt
+
+ROOM TYPES:
+- hotelId
+- name
+- description
+- pricePerNight
+- totalRooms
+- maxAdults
+- maxChildren
+- facilities
+- images
+- isActive
+- createdAt
+- updatedAt
+
+DAILY INVENTORY:
+- hotelId
+- roomTypeId
+- date
+- totalRooms
+- bookedRooms
+- updatedAt
+
+BOOKINGS:
+- bookingReference
+- customerId
+- hotelId
+- roomTypeId
+- checkIn
+- checkOut
+- numberOfRooms
+- adults
+- children
+- customerName
+- customerPhone
+- pricePerNightSnapshot
+- numberOfNights
+- estimatedTotal
+- status
+- specialRequests
+- handledBy
+- createdAt
+- updatedAt
+
+FOOD MENUS:
+- hotelId
+- name
+- description
+- category
+- price
+- imageUrl
+- isAvailable
+- updatedAt
+
+FACILITIES:
+- hotelId
+- name
+- description
+- isAvailable
+
+OWNER APPLICATIONS:
+- userId
+- hotelName
+- hotelAddress
+- phone
+- proofDocumentUrls
+- status
+- reviewedBy
+- reviewedAt
+- createdAt
+
+REVIEWS:
+- hotelId
+- customerId
+- bookingId
+- rating
+- comment
+- status
+- createdAt
+
+NOTIFICATIONS:
+- userId
+- title
+- message
+- type
+- relatedBookingId
+- isRead
+- createdAt
+
+ACTIVITY LOGS:
+- actorUserId
+- action
+- targetType
+- targetId
+- details
+- createdAt
+
+PLATFORM SETTINGS:
+- defaultCity
+- currency
+- supportedLanguages
+- contactInformation
+- publicWebsiteSettings
+
+Use server timestamps where appropriate.
+
+Use Firestore GeoPoint for actual map coordinates.
+
+Create all required Firestore composite indexes.
+
+---
+
+# 20. FIREBASE AUTHENTICATION AND SECURITY
+
+Implement Firebase Authentication.
+
+Support:
+- Email and password registration.
+- Login.
+- Logout.
+- Password reset.
+- User profile management.
+
+Enforce roles on the server and through Firestore Security Rules.
+
+SECURITY REQUIREMENTS:
+
+1. Customers cannot access other customers' bookings.
+2. Hotel owners cannot access other hotels' private data.
+3. Only administrators can approve hotel owners.
+4. Customers cannot change their role.
+5. Hotel owners cannot change their role.
+6. Only administrators can create or assign administrator permissions.
+7. Booking confirmation must be server-authorized.
+8. Inventory updates must be transactional.
+9. Private documents must not be publicly accessible.
+10. Uploaded files must be validated.
+11. Protect sensitive API endpoints.
+12. Use rate limiting where appropriate.
+13. Validate all incoming data.
+14. Prevent unauthorized database updates.
+
+Generate:
+- firestore.rules
+- storage.rules
+- firestore.indexes.json
+- Secure server-side booking functions.
+
+Never claim that security is complete without testing it.
+
+---
+
+# 21. FIREBASE STORAGE AND IMAGE UPLOADS
+
+Use Firebase Storage.
+
+Create storage paths:
+
+hotels/{hotelId}/cover/
+hotels/{hotelId}/gallery/
+hotels/{hotelId}/rooms/{roomTypeId}/
+hotels/{hotelId}/menu/
+
+Implement:
+- Upload image.
+- Preview image.
+- Replace image.
+- Delete image.
+- Upload progress.
+- File type validation.
+- File size validation.
+- Permission validation.
+- Error handling.
+
+Only the assigned authorized hotel owner or administrator can manage images for a hotel.
+
+---
+
+# 22. MAP INTEGRATION
+
+Create a hotel location map.
+
+Use stored hotel coordinates.
+
+Show:
+- Hotel pins.
+- Hotel names.
+- Address.
+- Hotel details link.
+
+Provide directions through an appropriate map service if configured.
+
+Do not create fake coordinates.
+
+If a hotel has no verified coordinates, show its address without a pin.
+
+Keep the map API key in secure configuration and apply the provider's key restrictions.
+
+---
+
+# 23. NOTIFICATION SYSTEM
+
+Implement in-app notifications for:
+
+- New booking request.
+- Booking confirmed.
+- Booking rejected.
+- Booking cancelled.
+- Owner application submitted.
+- Owner application approved.
+- Owner application rejected.
+- Hotel published.
+- Hotel suspended.
+
+Notifications must be visible only to the intended user.
+
+Email and SMS can be future integrations.
+
+Do not claim email or SMS notifications work until configured and tested.
+
+---
+
+# 24. ADMIN REPORTS AND STATISTICS
+
+Create reports for:
+
+- Total hotels.
+- Hotels by status.
+- Hotels by area.
+- Total booking requests.
+- Confirmed bookings.
+- Rejected bookings.
+- Cancelled bookings.
+- Most requested room types.
+- Hotel owner activity.
+
+Use real Firestore data.
+
+Provide date filters.
+
+Do not fabricate statistics.
+
+---
+
+# 25. DATA QUALITY AND DEMO DATA
+
+The platform is specifically for real hotels in Bannu.
+
+Do not invent:
+- Real hotel names.
+- Real phone numbers.
+- Real addresses.
+- Real prices.
+- Real ratings.
+- Real customer reviews.
+- Real room availability.
+- Real map coordinates.
+
+If sample records are needed:
+- Label them DEMO.
+- Use fictional sample details.
+- Keep them separate from real hotel records.
+- Provide an easy way to remove demo data.
+
+The system must function with an empty database.
+
+---
+
+# 26. RESPONSIVE DESIGN
+
+The website must work on:
+
+- Desktop computers.
+- Laptops.
+- Tablets.
+- Android phones.
+- iPhones.
+
+For mobile:
+- Responsive navigation.
+- Mobile-friendly hotel cards.
+- Responsive search form.
+- Readable prices.
+- Mobile-friendly dashboards.
+- Responsive tables or card-based table alternatives.
+- Touch-friendly buttons.
+
+Do not simply shrink the desktop design.
+
+Build a proper mobile experience.
+
+---
+
+# 27. ERROR HANDLING AND FORM VALIDATION
+
+Validate:
+- Required fields.
+- Hotel information.
+- Phone numbers.
+- Email addresses.
+- Prices.
+- Room inventory.
+- Guest limits.
+- Check-in and check-out dates.
+- Booking availability.
+- User roles.
+- File uploads.
+
+Show:
+- Loading indicators.
+- Success messages.
+- Error messages.
+- Empty states.
+- Confirmation dialogs.
+- Retry options.
+
+Do not leave buttons without functionality.
+
+Do not use fake loading states that imply an operation succeeded when it did not.
+
+---
+
+# 28. PROJECT FOLDER STRUCTURE
+
+Use a clean, maintainable project structure.
+
+Suggested:
+
+bannu-stay/
+  public/
+  src/
+    components/
+    pages/
+      Home/
+      Hotels/
+      HotelDetails/
+      Compare/
+      Food/
+      Auth/
+      Customer/
+      Owner/
+      Admin/
+    layouts/
+    services/
+    hooks/
+    contexts/
+    translations/
+      en.json
+      ur.json
+    types/
+    utils/
+    App.tsx
+    main.tsx
+  functions/
+    src/
+      bookings/
+      users/
+      notifications/
+  firestore.rules
+  firestore.indexes.json
+  storage.rules
+  .env.example
+  package.json
+  README.md
+
+Keep code reusable and organized.
+
+---
+
+# 29. DEVELOPMENT PHASES
+
+Build the application in these phases.
+
+PHASE 1:
+Project setup, routing, theme, navigation, responsive home page.
+
+PHASE 2:
+Firebase configuration, authentication, user roles, access control.
+
+PHASE 3:
+Administrator dashboard, hotel CRUD, hotel-owner applications.
+
+PHASE 4:
+Room management, prices, facilities, food menu, image uploads.
+
+PHASE 5:
+Public hotel listing, hotel details, search, filters, comparison.
+
+PHASE 6:
+Booking request workflow, confirmation, inventory transaction logic.
+
+PHASE 7:
+Customer dashboard, owner dashboard, notifications.
+
+PHASE 8:
+English and Urdu translations, RTL, maps, reviews.
+
+PHASE 9:
+Security testing, responsive testing, bug fixing, documentation, deployment.
+
+Do not skip the database and authorization foundation.
+
+---
+
+# 30. WINDOWS 10 AND VS CODE SETUP
+
+The developer uses Windows 10 and VS Code.
+
+Provide beginner-friendly PowerShell commands.
+
+Explain:
+- Node.js installation.
+- npm dependency installation.
+- Project configuration.
+- Firebase project creation.
+- Firebase Authentication setup.
+- Firestore setup.
+- Firebase Storage setup.
+- Environment variable setup.
+- Local development.
+- Production build.
+- Deployment.
+
+Python is installed, but Flutter is not installed.
+
+Do not require Flutter for the initial website.
+
+---
+
+# 31. REQUIRED FINAL DELIVERABLES
+
+Deliver:
+
+1. Complete React and TypeScript source code.
+2. Full website UI based on the attached design.
+3. Working public website.
+4. Working customer dashboard.
+5. Working hotel-owner dashboard.
+6. Working administrator dashboard.
+7. Firebase Authentication integration.
+8. Firestore database integration.
+9. Hotel management functionality.
+10. Room management functionality.
+11. Food menu management.
+12. Image upload integration.
+13. Booking request workflow.
+14. Server-side inventory confirmation.
+15. Firestore Security Rules.
+16. Firebase Storage Rules.
+17. Firestore indexes.
+18. English and Urdu support.
+19. Map integration.
+20. Reviews and notifications.
+21. README documentation.
+22. Windows 10 setup instructions.
+23. Firebase setup instructions.
+24. Deployment instructions.
+25. Testing instructions.
+
+---
+
+# 32. VERY IMPORTANT BUILD INSTRUCTIONS
+
+Do not just explain how to build Bannu Stay.
+
+Actually create the application in the available development environment.
+
+Do not generate only a homepage.
+
+Do not build a static HTML mockup.
+
+Do not use hardcoded hotel cards as the permanent data source.
+
+Do not leave non-functional buttons.
+
+Do not pretend that Firebase is connected when it is not.
+
+Do not claim that booking confirmation works before implementing and testing the backend logic.
+
+Do not use the attached image as a single background image.
+
+Recreate its design as a complete collection of working components.
+
+Use the attached image as the visual reference across the whole application.
+
+If the full project is too large to complete in one generation, build it phase by phase while preserving the same architecture and design.
+
+After each phase:
+- List completed files.
+- List implemented features.
+- Identify required Firebase setup.
+- Run available tests.
+- Fix errors.
+- Explain what remains.
+
+Do not discard completed work when continuing to the next phase.
+
+# FINAL PRODUCT
+
+Build **BANNU STAY**:
+
+A professional, bilingual, responsive hotel discovery and booking-request platform specifically for Bannu, Pakistan.
+
+It must allow:
+- Visitors to discover hotels.
+- Customers to request bookings.
+- Hotel owners to manage their own properties.
+- Administrators to control the entire platform.
+- New hotels to be added at any time through the admin dashboard.
+
+The website must follow the attached navy-blue, white, and golden-yellow design reference and provide real, secure, database-connected functionality.
+
+Build it professionally, with future expansion to an Android application in mind.
